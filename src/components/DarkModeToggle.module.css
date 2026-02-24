@@ -1,0 +1,44 @@
+.toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-full);
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.toggle:hover {
+    border-color: var(--accent-primary);
+    background: var(--accent-muted);
+}
+
+.icon {
+    font-size: 1.125rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.placeholder {
+    width: 90px;
+    height: 38px;
+}
+
+@media (max-width: 640px) {
+    .text {
+        display: none;
+    }
+
+    .toggle {
+        padding: 0.5rem;
+        width: 40px;
+        height: 40px;
+        justify-content: center;
+    }
+}
